@@ -1,0 +1,2 @@
+"""FikirRadar çekirdek uygulama paketi."""
+
