@@ -288,61 +288,6 @@ Başka bir yerel port seçin:
 streamlit run app.py --server.port 8502
 ```
 
-### SQLite veritabanı kilitli
-
-Aynı proje veritabanını kullanan diğer Streamlit sürecini kapatın ve yeniden indekslemeyi tekrar deneyin. Uygulama teknik traceback yerine Türkçe hata mesajı gösterir.
-
-### PDF indekslenmiyor
-
-PDF'nin seçilebilir metin katmanı içerdiğini doğrulayın. Taranmış görüntü PDF'leri OCR olmadan okunamaz ve uyarıyla atlanır.
-
-### Yeni belge sayaçlarda görünmüyor
-
-Dosyanın `documents/` altında `.txt`, `.md` veya `.pdf` uzantısıyla bulunduğunu kontrol edin ve **Belgeleri Yeniden İndeksle** düğmesine basın.
-
-### Bağımlılık kurulumu bozuldu
-
-Sanal ortamı yeniden oluşturup `pip install -r requirements.txt` komutunu tekrar çalıştırın. `pip check` çıktısının hata vermemesi gerekir.
-
-## Sınırlılıklar
-
-- TF-IDF sözcük eşleşmesine dayanır; eş anlamlı ve dolaylı anlam ilişkilerini embedding modelleri kadar iyi yakalayamaz.
-- Yerel AI katmanı TF-IDF, cosine similarity ve açıklanabilir kurallar kullanır; üretken LLM veya gelecek başarısı tahmin modeli değildir.
-- PDF desteği yalnızca metin katmanına sahip belgeler içindir; OCR bulunmaz.
-- Puanlar bilimsel yatırım veya başarı tahmini değildir.
-- Örnek belgeler genel girişimcilik eğitimi içindir ve sektör uzmanlığı sağlamaz.
-- SQLite ve bellek içi TF-IDF, küçük/orta demo koleksiyonları için tasarlanmıştır.
-
-## Gelecekte yapılabilecek geliştirmeler
-
-- Tamamen opsiyonel Microsoft Foundry Local adaptörü
-- Türkçe yerel embedding modeliyle anlamsal arama
-- OCR ile taranmış PDF desteği
-- Birden fazla değeri karşılaştıran deney geçmişi
-- Kaynak kapsamı ve retrieval kalitesi için daha geniş değerlendirme veri seti
-- Yerel ağda ekip içi kullanım için kimlik doğrulama ve rol yönetimi
-
-Bu geliştirmeler varsayılan çevrimdışı ve anahtarsız çalışma ilkesini bozmadan eklenmelidir.
-
-## 5 dakikalık demo senaryosu
-
-**0:00-0:35 - AI product cockpit:** Ürün üst barını, canlı sistem konsolundaki 7 araç / 5 kaynak / 46 parça değerlerini ve yedi kartlı AI yetenek matrisini gösterin.
-
-**0:35-1:00 - Örnek giriş:** Üç ayrıntılı senaryodan birini seçip **Örnek fikri forma doldur** düğmesine basın. Segment, son olay, mevcut alternatif ve ölçülebilir farkın alanlara geldiğini gösterin.
-
-**1:00-1:40 - Analiz ve RAG izi:** **Fikri Analiz Et** düğmesine basın. KPI'ları, doğrulama kararını ve sorgudan AI sentezine uzanan 4/4 yerel RAG işlem izini açıklayın.
-
-**1:40-2:20 - Kaynaklı AI:** **AI · Kanıt Sentezi** ile gerçek kaynak adlarını ve benzerlik yüzdelerini gösterin; ardından **AI · Görüşme Tasarımcısı** çıktısını açın.
-
-**2:20-2:55 - Tam AI paketi:** **Tüm AI Paketini Üret** düğmesiyle ilerlemeyi 7/7 ve %100 yapın; yedi genişletilebilir çıktıyı ve iki AI indirme seçeneğini gösterin.
-
-**2:55-3:50 - MVP Uygulama Planı:** Must-have/kapsam dışı ayrımını, kabul kriterlerini, teknik planı ve dört haftalık teslim kapılarını gösterin; checklist'ten bir maddeyi tamamlayın.
-
-**3:50-4:20 - Kanıt ve strateji:** Kaynak kartını açın; risk, deney ve skor gerekçelerini gösterin.
-
-**4:20-4:45 - Teslim edilebilir çıktı:** Rapor kodunu gösterin; tam Markdown, JSON şema 2.0, seçili AI çıktısı ve tam AI paketi indirmelerini açıklayın.
-
-**4:45-5:00 - Yeni tur:** **Yeni Analiz Başlat** düğmesiyle alanların temizlendiğini gösterin; kenar çubuğundaki yeniden indeksleme akışını kısaca açıklayın.
 
 ## Etik ve gizlilik notu
 
